@@ -1,0 +1,10 @@
+# Launcher icon for the staff app. Put your images in branding/staff/, then run:
+#   dart run flutter_launcher_icons
+# Icons are written to android/app/src/staff/res and override the shared ones.
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  min_sdk_android: 24
+  image_path: "branding/staff/icon.png"                        # 1024x1024, full icon (older Android)
+  adaptive_icon_foreground: "branding/staff/icon_foreground.png" # 1024x1024, logo in the middle ~66%, transparent around
+  adaptive_icon_background: "#140C08"                        # background colour behind the logo
